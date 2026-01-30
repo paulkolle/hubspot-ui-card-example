@@ -1,0 +1,12 @@
+{
+    "uid": "deal_webhook_card",
+    "type": "card",
+    "config": {
+        "name": "Deal Webhook Sender",
+        "location": "crm.record.tab",
+        "entrypoint": "/app/cards/DealWebhookCard.tsx",
+        "objectTypes": [
+            "deals"
+        ]
+    }
+}
