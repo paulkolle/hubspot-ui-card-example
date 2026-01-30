@@ -20,7 +20,7 @@
     "permittedUrls": {
       "fetch": [
         "https://api.hubapi.com",
-        "https://webhook.site/20dad12f-aa99-4b4f-be41-595e974a8fda"
+        "https://webhook.site"
       ],
       "iframe": [],
       "img": []

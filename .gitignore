@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+src/app/dist/
+src/app/.vite/
+
+# HubSpot CLI
+.hubspot/
+hubspot.config.yml
+
+# Local development config (may contain sensitive proxy settings)
+# Uncomment the next line if you don't want to share your local.json
+# src/app/local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code settings (local)
+.claude/settings.local.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
